@@ -71,4 +71,8 @@ forkして使わせて貰っています。
   <td><code>openBookmarkDialog</code></td>
   <td>Bookmark ダイアログを開く</td>
 </tr>
+<tr>
+  <td><code>addBookmark</code></td>
+  <td>bookmarkに追加するためのダイアログ表示</td>
+</tr>
 </table>
