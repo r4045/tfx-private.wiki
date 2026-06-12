@@ -14,3 +14,11 @@ forkして使わせて貰っています。
 - ファイルペインのキー移動(エクスプローラ風 / Vim風の切り替え)
 - Bookmarkの設定方法
 - Bookmarkの展開方法拡張
+
+vi mode key Assign
+```
+j/k     上下          a   新規ファイル
+h/l     親/開く        n   新規ディレクトリ
+g/G     先頭/末尾      c/x/p  コピー/カット/貼り付け
+                      v   （空き＝visual select 予約）
+```
