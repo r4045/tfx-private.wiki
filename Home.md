@@ -21,10 +21,28 @@ forkして使わせて貰っています。
 | `h` / `l` | 親ディレクトリ / 開く | `n` | 新規ディレクトリ |
 | `g` / `G` | 先頭 / 末尾 | `c` / `x` / `p` | コピー / カット / 貼り付け |
 |  |  | `v` | （空き＝Visual Select 予約） |
+
+
 - ショーっとカットコマンド追加
-| コマンド名 | 説明 |
-|-----------|------|
-| `moveClipboard` | クリップボードにあるパスへ移動 |
-| `openExplorer` | 現在のフォルダを Explorer で開く |
-| `pathToClipboard` | 現在のフォルダ、または現在選択されているファイルのパスをクリップボードへ登録 |
-| `openBookmarkDialog` | Bookmark ダイアログを開く |
+<table>
+<tr>
+  <th>コマンド名</th>
+  <th>説明</th>
+</tr>
+<tr>
+  <td><code>moveClipboard</code></td>
+  <td>クリップボードにあるパスへ移動</td>
+</tr>
+<tr>
+  <td><code>openExplorer</code></td>
+  <td>現在のフォルダを Explorer で開く</td>
+</tr>
+<tr>
+  <td><code>pathToClipboard</code></td>
+  <td>現在のフォルダ、または現在選択されているファイルのパスをクリップボードへ登録</td>
+</tr>
+<tr>
+  <td><code>openBookmarkDialog</code></td>
+  <td>Bookmark ダイアログを開く</td>
+</tr>
+</table>
