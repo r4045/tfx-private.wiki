@@ -15,12 +15,38 @@ forkして使わせて貰っています。
 - ファイルペインのキー移動
   - エクスプローラモード
   - Vimモード
-| 移動 | 説明 | 操作 | 説明 |
-|------|------|------|------|
-| `j` / `k` | 上下移動 | `a` | 新規ファイル |
-| `h` / `l` | 親ディレクトリ / 開く | `n` | 新規ディレクトリ |
-| `g` / `G` | 先頭 / 末尾 | `c` / `x` / `p` | コピー / カット / 貼り付け |
-|  |  | `v` | （空き＝Visual Select 予約） |
+<table>
+<tr>
+  <th>移動</th>
+  <th>説明</th>
+  <th>操作</th>
+  <th>説明</th>
+</tr>
+<tr>
+  <td><code>j</code> / <code>k</code></td>
+  <td>上下移動</td>
+  <td><code>a</code></td>
+  <td>新規ファイル</td>
+</tr>
+<tr>
+  <td><code>h</code> / <code>l</code></td>
+  <td>親ディレクトリ / 開く</td>
+  <td><code>n</code></td>
+  <td>新規ディレクトリ</td>
+</tr>
+<tr>
+  <td><code>g</code> / <code>G</code></td>
+  <td>先頭 / 末尾</td>
+  <td><code>c</code> / <code>x</code> / <code>p</code></td>
+  <td>コピー / カット / 貼り付け</td>
+</tr>
+<tr>
+  <td></td>
+  <td></td>
+  <td><code>v</code></td>
+  <td>（空き＝Visual Select 予約）</td>
+</tr>
+</table>
 
 
 - ショーっとカットコマンド追加
